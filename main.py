@@ -8,8 +8,7 @@ def showOptions() -> None:
 def saveLines(lines: list) -> None:
     filename = input("Insert filename: ")
     with open(filename, "w", encoding="UTF-8") as file:
-        for line in lines:
-            file.write(line + "\n")
+        file.writelines(lines)
     return None
 
 def main() -> None:
@@ -21,7 +20,7 @@ def main() -> None:
             choice = input("Your choice: ")
             if choice == "1":
                 text = input("Insert text: ")
-                lines.append(text)
+                lines.append(text + "\n")
             elif choice == "2":
                 saveLines(lines)
             elif choice == "0":
