@@ -7,7 +7,7 @@ def showOptions() -> None:
 
 def saveLines(lines: list) -> None:
     filename = input("Insert filename: ")
-    with open(filename, "w") as file:
+    with open(filename, "w", encoding="UTF-8") as file:
         for line in lines:
             file.write(line + "\n")
     return None
